@@ -1,0 +1,12 @@
+/node_modules
+/vendor
+/public/build
+/.git
+.env
+.env.*
+!.env.example
+/database/*.sqlite
+/storage/*.key
+/storage/logs/*
+npm-debug.log
+yarn-error.log
