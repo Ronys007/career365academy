@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { createInertiaApp } from '@inertiajs/react';
 
 createInertiaApp({
-    title: (title) => (title ? `${title} — Career365Academy` : 'Career365Academy — University Cloud & M365 Partnership'),
+    title: (title) => (title ? `${title} — Career365Academy` : 'Career365Academy — Enterprise Cloud & M365 Training'),
     resolve: (name) => {
         const pages = import.meta.glob('./Pages/**/*.jsx', { eager: true });
         return pages[`./Pages/${name}.jsx`];

@@ -50,7 +50,7 @@ const WhatsAppIcon = ({ className = 'w-5 h-5' }) => (
 const INITIAL_FORM_DATA = {
   name: '',
   role: 'Faculty / Placement Cell',
-  institution: 'Bundelkhand University, Jhansi',
+  institution: '',
   email: '',
   phone: '',
   batchSize: '30–50 Students (Pilot)',
@@ -131,7 +131,7 @@ export default function Home() {
 
   const buildPilotWhatsAppMessage = (data) => {
     const lines = [
-      'Hello Nikhil, I would like to schedule a Career365Academy Pilot Batch.',
+      'Hello Career365Academy, I would like to schedule a Pilot Batch.',
       `Name: ${data.name}`,
       `Role: ${data.role}`,
       `Institution: ${data.institution}`,
@@ -208,7 +208,7 @@ export default function Home() {
                 Career365Academy
               </div>
               <div className="text-[10px] sm:text-[11px] font-medium text-slate-500 mt-0.5 truncate">
-                University Cloud &amp; M365 Partnership
+                Enterprise Cloud &amp; M365 Training
               </div>
             </div>
           </a>
@@ -222,10 +222,10 @@ export default function Home() {
               Live Labs
             </a>
             <a href="#tracks" className="hover:text-[#0B467C] transition-colors">
-              11 Tech Tracks
+              Tech Tracks
             </a>
             <a href="#partnership" className="hover:text-[#0B467C] transition-colors">
-              Partnership &amp; FAQ
+              Contact &amp; FAQ
             </a>
           </nav>
 
@@ -233,7 +233,7 @@ export default function Home() {
           <div className="flex items-center gap-2.5">
             <a
               href={buildWhatsAppUrl(
-                'Hello Nikhil, I visited the Career365Academy university partnership site and would like to connect.'
+                'Hello Career365Academy, I visited your site and would like to connect.'
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -284,21 +284,21 @@ export default function Home() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3 py-2 rounded-xl hover:bg-slate-50"
               >
-                11 Tech Tracks
+                Tech Tracks
               </a>
               <a
                 href="#partnership"
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3 py-2 rounded-xl hover:bg-slate-50"
               >
-                Partnership &amp; FAQ
+                Contact &amp; FAQ
               </a>
             </div>
 
             <div className="pt-2 border-t border-slate-100 space-y-2">
               <a
                 href={buildWhatsAppUrl(
-                  'Hello Nikhil, I would like to connect regarding Career365Academy.'
+                  'Hello Career365Academy, I would like to connect regarding training programs.'
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -332,7 +332,7 @@ export default function Home() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100/80 border border-sky-200 text-[#0B467C] text-xs font-semibold">
                 <GraduationCap className="w-4 h-4" />
-                <span>Prepared for Bundelkhand University, Jhansi</span>
+                <span>Career365Academy • Cloud &amp; M365 Readiness</span>
               </div>
 
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-slate-950 tracking-tight leading-[1.08]">
@@ -343,7 +343,7 @@ export default function Home() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-                Bridge the gap between academic degrees and production IT roles. Career365Academy delivers hands-on tenant labs, 11 industry-aligned technology tracks, and lifetime career support for final-year graduates.
+                Bridge the gap between academic degrees and production IT roles. Career365Academy delivers hands-on tenant labs, industry-aligned technology tracks, and lifetime career support for final-year graduates.
               </p>
 
               <div className="flex flex-wrap items-center gap-3.5 pt-1">
@@ -359,13 +359,13 @@ export default function Home() {
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 font-semibold text-sm transition-all"
                 >
                   <Compass className="w-4 h-4 text-[#0078D4]" />
-                  <span>Explore 11 Tracks</span>
+                  <span>Explore Tracks</span>
                 </a>
               </div>
 
               <div className="grid grid-cols-3 gap-2.5 sm:gap-4 pt-6 border-t border-slate-200/80 max-w-xl">
                 <div>
-                  <div className="font-display text-xl sm:text-3xl font-extrabold text-slate-950">11</div>
+                  <div className="font-display text-xl sm:text-3xl font-extrabold text-slate-950">Hands-On</div>
                   <div className="text-[11px] sm:text-xs text-slate-500 font-medium mt-0.5">Enterprise Tech Tracks</div>
                 </div>
                 <div>
@@ -559,7 +559,7 @@ export default function Home() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div className="max-w-2xl">
               <span className="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#0078D4]">
-                11 Industry-Aligned Tracks
+                Industry-Aligned Tracks
               </span>
               <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight mt-2">
                 Comprehensive 5-Layer Curriculum Explorer
@@ -591,7 +591,7 @@ export default function Home() {
                 }`}
               >
                 <LayoutGrid className="w-4 h-4" />
-                <span>All 11 Overview</span>
+                <span>All Tracks Overview</span>
               </button>
             </div>
           </div>
@@ -811,31 +811,22 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ==================== PARTNERSHIP & FAQ SECTION ==================== */}
+      {/* ==================== CONTACT & FAQ SECTION ==================== */}
       <section id="partnership" className="py-20 bg-white border-t border-slate-200/70">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-6 space-y-6">
               <span className="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#0078D4]">
-                University Partnership
+                Career365Academy
               </span>
               <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight">
-                Launch a Zero-Friction Pilot Batch at Bundelkhand University
+                Launch a Zero-Friction Pilot Batch
               </h2>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 Start with an introductory Microsoft 365 &amp; Cloud workshop for final-year students, evaluate engagement and lab completion, and scale seamlessly with your academic calendar.
               </p>
 
-              <div className="grid sm:grid-cols-2 gap-4">
-                <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-1.5">
-                  <Users className="w-5 h-5 text-[#0078D4]" />
-                  <div className="font-display font-bold text-sm text-slate-900">
-                    Dedicated Mentor Support
-                  </div>
-                  <p className="text-xs text-slate-600 leading-relaxed">
-                    Direct guidance from enterprise practitioners led by Nikhil Verma.
-                  </p>
-                </div>
+              <div className="grid sm:grid-cols-1 gap-4">
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-1.5">
                   <MapPin className="w-5 h-5 text-[#0078D4]" />
                   <div className="font-display font-bold text-sm text-slate-900">
@@ -854,7 +845,7 @@ export default function Home() {
                   Connect with Career365Academy
                 </div>
                 <p className="text-sm text-slate-600">
-                  Reach out directly to schedule an introductory workshop or request the full institutional proposal.
+                  Reach out directly to schedule an introductory workshop or connect with our team.
                 </p>
 
                 <div className="space-y-3 pt-1">
@@ -872,8 +863,21 @@ export default function Home() {
                   </a>
 
                   <a
+                    href="mailto:info@career365academy.com"
+                    className="flex items-center gap-3.5 p-3.5 rounded-2xl bg-slate-50 hover:bg-sky-50 border border-slate-200/80 hover:border-sky-200 transition-colors group"
+                  >
+                    <div className="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-[#0078D4] group-hover:scale-105 transition-transform">
+                      <Mail className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <div className="text-xs text-slate-500 font-medium">Email Us</div>
+                      <div className="text-sm font-semibold text-slate-900">info@career365academy.com</div>
+                    </div>
+                  </a>
+
+                  <a
                     href={buildWhatsAppUrl(
-                      'Hello Nikhil Verma, I would like to discuss the Career365Academy University Partnership & Pilot Batch.'
+                      'Hello Career365Academy, I would like to discuss the Pilot Batch & training programs.'
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -885,7 +889,7 @@ export default function Home() {
                       </div>
                       <div>
                         <div className="text-xs text-emerald-700 font-semibold">Instant WhatsApp Connect</div>
-                        <div className="text-sm font-bold text-slate-900">Message Nikhil Directly</div>
+                        <div className="text-sm font-bold text-slate-900">Message Career365Academy Directly</div>
                       </div>
                     </div>
                     <ExternalLink className="w-4 h-4 text-emerald-700 shrink-0" />
@@ -901,7 +905,7 @@ export default function Home() {
                 </button>
 
                 <p className="text-[11px] text-slate-500 text-center mt-4 leading-relaxed">
-                  Prepared exclusively for Bundelkhand University, Jhansi. Career support &amp; placement assistance provided — employment and exam results are not guaranteed.
+                  Career support &amp; placement assistance provided — employment and exam results are not guaranteed.
                 </p>
               </div>
             </div>
@@ -911,7 +915,7 @@ export default function Home() {
           <div className="mt-20 pt-16 border-t border-slate-200/80">
             <div className="max-w-2xl mb-8">
               <span className="font-mono-code text-xs font-semibold uppercase tracking-widest text-[#0078D4]">
-                Partnership &amp; Program FAQs
+                Program FAQs
               </span>
               <h3 className="font-display text-2xl sm:text-3xl font-extrabold text-slate-950 mt-2">
                 Quick answers for faculty &amp; students
@@ -956,27 +960,22 @@ export default function Home() {
       </section>
 
       {/* ==================== FOOTER ==================== */}
-      <footer className="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
+      <footer className="bg-slate-950 text-slate-400 pt-10 pb-24 sm:pb-24 border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div className="flex items-center gap-2.5 text-slate-200 font-semibold">
             <span className="w-7 h-7 rounded-lg bg-[#0078D4] text-white flex items-center justify-center font-display font-extrabold text-[11px]">
               365
             </span>
-            <span>Career365Academy • University Partnership Portal</span>
+            <span>Career365Academy</span>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-4">
             <a href="tel:+917905343569" className="hover:text-white transition-colors inline-flex items-center gap-1.5">
               <Phone className="w-3.5 h-3.5" />
               <span>+91 7905343569</span>
             </a>
-            <a
-              href={buildWhatsAppUrl('Hello Nikhil, connecting from Career365Academy footer.')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-emerald-400 transition-colors inline-flex items-center gap-1.5"
-            >
+            <a href="mailto:info@career365academy.com" className="hover:text-white transition-colors inline-flex items-center gap-1.5">
               <Mail className="w-3.5 h-3.5" />
-              <span>WhatsApp Connect</span>
+              <span>info@career365academy.com</span>
             </a>
           </div>
         </div>
@@ -990,7 +989,7 @@ export default function Home() {
               <div>
                 <h3 className="font-display font-bold text-lg">Schedule Pilot Batch Consultation</h3>
                 <p className="text-xs text-sky-100 mt-0.5">
-                  Bundelkhand University, Jhansi × Career365Academy
+                  Career365Academy • Enterprise Cloud &amp; M365 Readiness
                 </p>
               </div>
               <button
@@ -1009,7 +1008,7 @@ export default function Home() {
                 </div>
                 <p className="text-sm text-slate-600 leading-relaxed">
                   Thank you, <span className="font-semibold text-slate-900">{formData.name || 'Partner'}</span>. Your pilot workshop request for{' '}
-                  <span className="font-semibold text-slate-900">{formData.institution}</span> is ready. Send it directly on WhatsApp for an instant response from Nikhil Verma.
+                  <span className="font-semibold text-slate-900">{formData.institution}</span> is ready. Send it directly on WhatsApp for an instant response from Career365Academy.
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
                   <a
@@ -1067,13 +1066,14 @@ export default function Home() {
 
                 <div>
                   <label className="block text-xs font-semibold text-slate-700 mb-1">
-                    Institution *
+                    Institution / Organization *
                   </label>
                   <input
                     type="text"
                     required
                     value={formData.institution}
                     onChange={(e) => setFormData({ ...formData, institution: e.target.value })}
+                    placeholder="Your institution or organization"
                     className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#00A8FF]/30 focus:border-[#0078D4]"
                   />
                 </div>
@@ -1088,7 +1088,7 @@ export default function Home() {
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      placeholder="faculty@bujhansi.ac.in"
+                      placeholder="info@career365academy.com"
                       className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#00A8FF]/30 focus:border-[#0078D4]"
                     />
                   </div>
@@ -1153,13 +1153,13 @@ export default function Home() {
             {/* Widget Header */}
             <div className="bg-gradient-to-r from-emerald-600 to-teal-600 text-white p-4 flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <div className="relative w-10 h-10 rounded-full bg-white/15 flex items-center justify-center font-display font-bold text-sm">
-                  NV
+                <div className="relative w-10 h-10 rounded-full bg-white/15 flex items-center justify-center font-display font-bold text-xs">
+                  365
                   <span className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-300 border-2 border-emerald-600" />
                 </div>
                 <div>
-                  <div className="font-display font-bold text-sm leading-tight">Nikhil Verma</div>
-                  <div className="text-[11px] text-emerald-100">Career365Academy • Replies quickly</div>
+                  <div className="font-display font-bold text-sm leading-tight">Career365Academy</div>
+                  <div className="text-[11px] text-emerald-100">Replies quickly</div>
                 </div>
               </div>
               <button
@@ -1174,15 +1174,15 @@ export default function Home() {
             {/* Widget Body */}
             <div className="p-4 bg-slate-50 space-y-3">
               <div className="p-3 rounded-2xl rounded-tl-sm bg-white border border-slate-200/80 text-xs text-slate-700 leading-relaxed shadow-2xs">
-                Hi there! 👋 Have a question about the <strong>University Pilot Batch</strong>, <strong>11 Tech Tracks</strong>, or <strong>Student Enrollment</strong>? Pick a quick topic or message us directly on WhatsApp.
+                Hi there! 👋 Have a question about the <strong>Pilot Batch</strong>, <strong>Tech Tracks</strong>, or <strong>Student Enrollment</strong>? Pick a quick topic or message us directly on WhatsApp.
               </div>
 
               {/* One-Tap Preset Messages */}
               <div className="space-y-1.5">
                 {[
-                  'Hi Nikhil, I want to schedule a University Pilot Batch.',
-                  'Hi Nikhil, please share student enrollment & fee details.',
-                  'Hi Nikhil, I would like the 11-Track curriculum brochure.'
+                  'Hi Career365Academy, I want to schedule a Pilot Batch.',
+                  'Hi Career365Academy, please share student enrollment & fee details.',
+                  'Hi Career365Academy, I would like the curriculum brochure.'
                 ].map((preset) => (
                   <a
                     key={preset}
@@ -1214,7 +1214,7 @@ export default function Home() {
                 <a
                   href={buildWhatsAppUrl(
                     whatsappCustomMsg.trim() ||
-                      'Hello Nikhil, I would like to connect regarding Career365Academy.'
+                      'Hello Career365Academy, I would like to connect regarding training programs.'
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

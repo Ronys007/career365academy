@@ -90,8 +90,8 @@ export const LAB_SCENARIOS = [
 
 export const FAQ_ITEMS = [
   {
-    q: 'How does the pilot batch work for Bundelkhand University?',
-    a: 'We begin with a zero-friction introductory Microsoft 365 workshop for interested final-year students, followed by a focused pilot batch aligned to your academic timetable so faculty can evaluate real engagement and lab outcomes before scaling.'
+    q: 'How does the pilot batch work?',
+    a: 'We begin with a zero-friction introductory Microsoft 365 workshop for interested students, followed by a focused pilot batch aligned to your schedule so you can evaluate real engagement and lab outcomes before scaling.'
   },
   {
     q: 'What does "Lifetime Support" actually include?',
@@ -138,7 +138,7 @@ export const JOURNEY_STEPS = [
     subtitle: 'No expiry tied to batch completion',
     description:
       'Dedicated Technical + HR mock interviews, ATS resume positioning, and ongoing referrals until placed—plus free upskilling for future job switches.',
-    outcome: 'Long-term career partnership for every Bundelkhand University graduate.'
+    outcome: 'Long-term career support for every Career365Academy graduate.'
   }
 ];
 
