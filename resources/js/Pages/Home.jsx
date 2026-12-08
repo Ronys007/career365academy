@@ -960,8 +960,8 @@ export default function Home() {
       </section>
 
       {/* ==================== FOOTER ==================== */}
-      <footer className="bg-slate-950 text-slate-400 pt-10 pb-24 sm:pb-24 border-t border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <footer className="bg-slate-950 text-slate-400 pt-10 pb-24 border-t border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 sm:pr-24 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div className="flex items-center gap-2.5 text-slate-200 font-semibold">
             <span className="w-7 h-7 rounded-lg bg-[#0078D4] text-white flex items-center justify-center font-display font-extrabold text-[11px]">
               365
@@ -1231,7 +1231,7 @@ export default function Home() {
         {/* Floating WhatsApp Trigger Button */}
         <button
           onClick={() => setWhatsappWidgetOpen((prev) => !prev)}
-          className="group relative flex items-center gap-2.5 pl-4 pr-5 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl shadow-emerald-900/25 hover:shadow-2xl transition-all active:scale-95 cursor-pointer animate-float"
+          className="group relative flex items-center justify-center w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl shadow-emerald-900/25 hover:shadow-2xl transition-all active:scale-95 cursor-pointer animate-float"
           aria-label="Open WhatsApp Chat"
         >
           <span className="relative flex h-6 w-6 items-center justify-center">
@@ -1239,9 +1239,6 @@ export default function Home() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-300 opacity-60" />
             )}
             <WhatsAppIcon className="relative w-6 h-6" />
-          </span>
-          <span className="text-sm font-bold tracking-tight hidden sm:inline">
-            Chat on WhatsApp
           </span>
         </button>
       </div>
