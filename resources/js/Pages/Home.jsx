@@ -850,19 +850,6 @@ export default function Home() {
 
                 <div className="space-y-3 pt-1">
                   <a
-                    href="tel:+917905343569"
-                    className="flex items-center gap-3.5 p-3.5 rounded-2xl bg-slate-50 hover:bg-sky-50 border border-slate-200/80 hover:border-sky-200 transition-colors group"
-                  >
-                    <div className="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-[#0078D4] group-hover:scale-105 transition-transform">
-                      <Phone className="w-5 h-5" />
-                    </div>
-                    <div>
-                      <div className="text-xs text-slate-500 font-medium">Direct Phone</div>
-                      <div className="text-sm font-semibold text-slate-900">+91 7905343569</div>
-                    </div>
-                  </a>
-
-                  <a
                     href="mailto:info@career365academy.com"
                     className="flex items-center gap-3.5 p-3.5 rounded-2xl bg-slate-50 hover:bg-sky-50 border border-slate-200/80 hover:border-sky-200 transition-colors group"
                   >
@@ -969,9 +956,14 @@ export default function Home() {
             <span>Career365Academy</span>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <a href="tel:+917905343569" className="hover:text-white transition-colors inline-flex items-center gap-1.5">
-              <Phone className="w-3.5 h-3.5" />
-              <span>+91 7905343569</span>
+            <a
+              href={buildWhatsAppUrl('Hello Career365Academy, I would like to connect.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-emerald-400 transition-colors inline-flex items-center gap-1.5"
+            >
+              <WhatsAppIcon className="w-3.5 h-3.5 text-emerald-400" />
+              <span>Chat on WhatsApp</span>
             </a>
             <a href="mailto:info@career365academy.com" className="hover:text-white transition-colors inline-flex items-center gap-1.5">
               <Mail className="w-3.5 h-3.5" />
