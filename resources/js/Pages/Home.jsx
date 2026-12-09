@@ -860,14 +860,23 @@ export default function Home() {
                 Start with an introductory Microsoft 365 &amp; Cloud workshop for final-year students, evaluate engagement and lab completion, and scale seamlessly with your academic calendar.
               </p>
 
-              <div className="grid sm:grid-cols-1 gap-4">
+              <div className="grid sm:grid-cols-2 gap-4">
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-1.5">
                   <MapPin className="w-5 h-5 text-[#0078D4]" />
                   <div className="font-display font-bold text-sm text-slate-900">
-                    Campus &amp; Hybrid Delivery
+                    Flexible Live &amp; Hybrid Batches
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Tailored for flexible academic schedules.
+                    Interactive online, weekend, and campus-aligned sessions built around student schedules.
+                  </p>
+                </div>
+                <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-1.5">
+                  <Shield className="w-5 h-5 text-[#0078D4]" />
+                  <div className="font-display font-bold text-sm text-slate-900">
+                    Live Labs &amp; Lifetime Support
+                  </div>
+                  <p className="text-xs text-slate-600 leading-relaxed">
+                    Hands-on M365 &amp; Azure sandboxes paired with mock interviews and career guidance.
                   </p>
                 </div>
               </div>
