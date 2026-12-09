@@ -1118,6 +1118,7 @@ export default function Home() {
                     onChange={(e) => setFormData({ ...formData, batchSize: e.target.value })}
                     className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#00A8FF]/30 focus:border-[#0078D4]"
                   >
+                    <option>Individual Student</option>
                     <option>30–50 Students (Pilot)</option>
                     <option>50–100 Students</option>
                     <option>100+ Students (Department-Wide)</option>
