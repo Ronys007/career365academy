@@ -833,7 +833,7 @@ export default function Home() {
                     Campus &amp; Hybrid Delivery
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Tailored for Bundelkhand University, Jhansi academic schedules.
+                    Tailored for flexible academic schedules.
                   </p>
                 </div>
               </div>
