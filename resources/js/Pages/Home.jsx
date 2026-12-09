@@ -32,6 +32,7 @@ import {
   TRACK_CATEGORIES,
   buildWhatsAppUrl
 } from '../data/career365Data';
+import PlacementCompanies from '../Components/PlacementCompanies';
 
 /**
  * Crisp inline WhatsApp SVG icon for universal brand recognition.
@@ -443,6 +444,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ==================== PLACEMENT COMPANIES ==================== */}
+      <PlacementCompanies />
 
       {/* ==================== METHODOLOGY & LIVE LABS SECTION ==================== */}
       <section id="methodology" className="py-20 bg-white border-t border-slate-200/70">
